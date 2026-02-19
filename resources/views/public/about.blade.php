@@ -23,7 +23,7 @@
                 </div>
                 <h2 class="text-2xl font-bold text-gray-900 mb-4">Our Mission</h2>
                 <p class="text-gray-600 leading-relaxed">
-                    To empower communities through sustainable development programs that address the root causes of poverty, improve access to quality education and healthcare, and build resilient, self-sufficient communities that thrive for generations to come.
+                    To promote grassroots climate awareness, strengthen community capacity for climate adaptation and mitigation, and foster inclusive development through education, advocacy, partnerships, and sustainable practices.
                 </p>
             </div>
             <div class="bg-teal-50 rounded-2xl p-8">
@@ -35,7 +35,7 @@
                 </div>
                 <h2 class="text-2xl font-bold text-gray-900 mb-4">Our Vision</h2>
                 <p class="text-gray-600 leading-relaxed">
-                    A world where every community has the resources, knowledge, and capacity to create positive change, where no one is left behind, and where sustainable development is a reality for all. We envision thriving communities where people live with dignity and opportunity.
+                    A resilient and environmentally responsible society where communities are empowered to actively engage in climate action and sustainable development.
                 </p>
             </div>
         </div>
@@ -78,24 +78,17 @@
         </div>
         
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Inclusiveness -->
             <div class="text-center">
                 <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
                     </svg>
                 </div>
-                <h3 class="text-lg font-bold text-gray-900 mb-2">Community First</h3>
-                <p class="text-gray-600 text-sm">We prioritize the needs and voices of the communities we serve in every decision we make.</p>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Inclusiveness</h3>
+                <p class="text-gray-600 text-sm">We believe everyone has a role in climate action, regardless of status, gender, or location.</p>
             </div>
-            <div class="text-center">
-                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-                    </svg>
-                </div>
-                <h3 class="text-lg font-bold text-gray-900 mb-2">Integrity</h3>
-                <p class="text-gray-600 text-sm">We operate with transparency, accountability, and the highest ethical standards.</p>
-            </div>
+            <!-- Sustainability -->
             <div class="text-center">
                 <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -103,8 +96,40 @@
                     </svg>
                 </div>
                 <h3 class="text-lg font-bold text-gray-900 mb-2">Sustainability</h3>
-                <p class="text-gray-600 text-sm">We design programs that create lasting change and can be maintained by communities long-term.</p>
+                <p class="text-gray-600 text-sm">We champion long-term solutions that preserve the environment and improve livelihoods.</p>
             </div>
+            <!-- Transparency -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Transparency</h3>
+                <p class="text-gray-600 text-sm">We are accountable to our communities, partners, and donors.</p>
+            </div>
+            <!-- Equity -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Equity</h3>
+                <p class="text-gray-600 text-sm">We promote fairness and justice in climate engagement, especially for vulnerable groups.</p>
+            </div>
+            <!-- Participation -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Participation</h3>
+                <p class="text-gray-600 text-sm">We encourage bottom-up approaches by involving communities in decision-making.</p>
+            </div>
+            <!-- Innovation -->
             <div class="text-center">
                 <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -112,7 +137,17 @@
                     </svg>
                 </div>
                 <h3 class="text-lg font-bold text-gray-900 mb-2">Innovation</h3>
-                <p class="text-gray-600 text-sm">We continuously seek new and better ways to address community challenges.</p>
+                <p class="text-gray-600 text-sm">We embrace creative and locally relevant solutions to climate challenges.</p>
+            </div>
+            <!-- Collaboration -->
+            <div class="text-center">
+                <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Collaboration</h3>
+                <p class="text-gray-600 text-sm">We work with governments, CSOs, development partners, and the private sector to amplify impact.</p>
             </div>
         </div>
     </div>
