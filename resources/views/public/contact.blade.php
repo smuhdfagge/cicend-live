@@ -29,7 +29,7 @@
                         </div>
                         <div class="ml-4">
                             <h3 class="font-semibold text-gray-900">Our Office</h3>
-                            <p class="text-gray-600">123 Development Street<br>City, Country 12345</p>
+                            <p class="text-gray-600">Suite 8, NUJ Plaza, Near Marhaba Cinema,<br>Farm Center, Kano</p>
                         </div>
                     </div>
                     
@@ -41,7 +41,7 @@
                         </div>
                         <div class="ml-4">
                             <h3 class="font-semibold text-gray-900">Email</h3>
-                            <a href="mailto:info@cicend.org" class="text-emerald-600 hover:text-emerald-700">info@cicend.org</a>
+                            <a href="mailto:cice4dev@gmail.com" class="text-emerald-600 hover:text-emerald-700">cice4dev@gmail.com</a>
                         </div>
                     </div>
                     
@@ -53,7 +53,8 @@
                         </div>
                         <div class="ml-4">
                             <h3 class="font-semibold text-gray-900">Phone</h3>
-                            <a href="tel:+1234567890" class="text-emerald-600 hover:text-emerald-700">+1 (234) 567-890</a>
+                            <p class="text-emerald-600">WhatsApp: <a href="https://wa.me/2348026939382" class="hover:text-emerald-700">+234 8026939382</a></p>
+                            <p class="text-emerald-600">Hotline: <a href="tel:+2347031086826" class="hover:text-emerald-700">+234 7031086826</a></p>
                         </div>
                     </div>
                 </div>
@@ -143,7 +144,7 @@
 
 <!-- Map Section -->
 <section class="h-96 bg-gray-200">
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648718453!2d-73.98656708459384!3d40.74844097932847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b30eac9f%3A0xaca05ca48ab5ac2c!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635959293659!5m2!1sen!2sus" 
-        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3903.0876543210123!2d8.5167!3d12.0022!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x11ae828e9cfa5a7b%3A0x85531a7f7c1234!2sFarm%20Center%2C%20Kano!5e0!3m2!1sen!2sng!4v1635959293659!5m2!1sen!2sng" 
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </section>
 @endsection
